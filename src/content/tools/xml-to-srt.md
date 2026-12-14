@@ -1,6 +1,6 @@
 ---
-title: "XML to SRT Converter: Subtitle XML to SRT | SubtitleFixer"
-description: "Convert XML subtitles to SRT: TTML, DFXP and YouTube timed-text XML are supported. Free, in your browser, no sign-up, files never leave your device."
+title: "XML to SRT Converter – Free, No Upload | SubtitleFixer"
+description: "Free XML to SRT converter for subtitle XML: TTML, DFXP and YouTube timed text. Runs in your browser, no sign-up, files never leave your device."
 h1: "XML to SRT Converter"
 slug: "xml-to-srt"
 answer: "To convert XML subtitles to SRT, drop your .xml file on this page: SubtitleFixer checks which kind of subtitle XML it is (TTML/DFXP or YouTube timed text), converts it to numbered SRT subtitles, and does it in your browser without uploading anything."
